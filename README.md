@@ -1,16 +1,20 @@
 # REASAN: Learning Reactive Safe Navigation for Legged Robots
-[**YouTube**](https://youtu.be/ivkr86J3R7g?si=ghiKTBRMQJmvbrYd) | **[arXiv](https://arxiv.org/abs/2512.09537)** | **[Website](https://asig-x.github.io/reasan_web)** | **[CAD Models](https://asig-x.github.io/reasan_web/cad-models.html)** 
+[**YouTube**](https://youtu.be/ivkr86J3R7g?si=ghiKTBRMQJmvbrYd) | **[arXiv](https://arxiv.org/abs/2512.09537)** | **[IEEE](https://ieeexplore.ieee.org/document/11861481)** | **[Website](https://asig-x.github.io/reasan_web)** | **[CAD Models](https://asig-x.github.io/reasan_web/cad-models.html)** 
 
 REASAN is a modularized end-to-end framework for learning legged reactive navigation in complex dynamic environments with a single LiDAR sensor. The system comprises four modules: three RL policies for locomotion, safety shielding, and navigation, and a transformer-based exteroceptive estimator, each trained as a lightweight neural network in simulation. In the real world, REASAN demonstrates fully onboard, real-time reactive navigation in complex environments across both single- and multi-robot settings.
 
 ### BibTex Citation
 ```
-@article{yuan2025reasan,
-  title={REASAN: Learning Reactive Safe Navigation for Legged Robots}, 
+@ARTICLE{11861481,
   author={Yuan, Qihao and Cao, Ziyu and Cao, Ming and Li, Kailai},
-  journal={arXiv preprint arXiv:2512.09537},
-  year={2025}
-}
+  journal={IEEE Robotics and Automation Letters}, 
+  title={REASAN: Learning Reactive Safe Navigation for Legged Robots}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-8},
+  keywords={Robots;Navigation;Learning (artificial intelligence);Training;Safety;Collision avoidance;Laser radar;Timing;Design methodology;Legs;Legged robots;sensor-based control;reinforcement learning},
+  doi={10.1109/LRA.2026.3766617}}
 ```
 
 Feel free to open issues if you encounter any problems or have any questions when using the code!
