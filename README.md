@@ -13,7 +13,6 @@ REASAN is a modularized end-to-end framework for learning legged reactive naviga
   volume={},
   number={},
   pages={1-8},
-  keywords={Robots;Navigation;Learning (artificial intelligence);Training;Safety;Collision avoidance;Laser radar;Timing;Design methodology;Legs;Legged robots;sensor-based control;reinforcement learning},
   doi={10.1109/LRA.2026.3766617}}
 ```
 
