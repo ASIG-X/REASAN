@@ -9,10 +9,10 @@ REASAN is a modularized end-to-end framework for learning legged reactive naviga
   author={Yuan, Qihao and Cao, Ziyu and Cao, Ming and Li, Kailai},
   journal={IEEE Robotics and Automation Letters}, 
   title={REASAN: Learning Reactive Safe Navigation for Legged Robots}, 
-  year={2026},
-  volume={},
-  number={},
-  pages={1-8},
+  year={2027},
+  volume={12},
+  number={2},
+  pages={2585-2592},
   doi={10.1109/LRA.2026.3766617}}
 ```
 
